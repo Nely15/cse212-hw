@@ -53,7 +53,7 @@ public static class Recursion
         for (int i = 0; i < letters.Length; i++)
         {
             string remainingLetters = letters.Remove(i, 1);
-            PermutationsChoose(results, remaining Letters, size, word + leters[i]);
+            PermutationsChoose(results, remainingLetters, size, word + letters[i]);
         }
     }
 
