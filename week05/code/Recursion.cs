@@ -21,7 +21,7 @@ public static class Recursion
         }
 
         return n * n + SumSquaresRecursive(n - 1);
-
+    }
     /// <summary>
     /// #############
     /// # Problem 2 #
