@@ -86,6 +86,7 @@ public class BinarySearchTree : IEnumerable<int>
             TraverseBackward(node.Right, values);
             values.Add(node.Data);
             TraverseBackward(node.Left, values);
+        }
     }
 
     /// <summary>
