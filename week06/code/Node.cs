@@ -28,24 +28,6 @@ public class Node
             else
                 Right.Insert(value);
         }
-            
-
-        if (value < Data)
-        {
-            // Insert to the left
-            if (Left is null)
-                Left = new Node(value);
-            else
-                Left.Insert(value);
-        }
-        else
-        {
-            // Insert to the right
-            if (Right is null)
-                Right = new Node(value);
-            else
-                Right.Insert(value);
-        }
     }
 
     public bool Contains(int value)
@@ -70,6 +52,6 @@ public class Node
         int leftHeight = Left?.GetHeight() ?? 0;
         int rightHeight = Right?.GetHeight() ?? 0;
         
-        return 1 + MathMax(leftHeight, rightHeight); // Replace this line with the correct return statement(s)
+        return 1 + Math.Max(leftHeight, rightHeight); // Replace this line with the correct return statement(s)
     }
 }
